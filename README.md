@@ -106,7 +106,7 @@ new allocation node and the requested amount of storage space. If there does not
 exist a region s.t. its size is greater than or equal to the request, `size`
 will be 0 and `start` will be the current `brk`.
 
-Calculation of space between allocation nodes is done thusly:
+Calculation of space between allocation nodes is done thus:
 
     :   ...    :
     +----------+
